@@ -54,6 +54,7 @@
 ;;     (eglot-inlay-hints-mode -1)))
 
 (after! editorconfig
+  (add-hook! 'c-ts-mode-hook #'editorconfig-mode-apply)
   (add-hook! 'c++-ts-mode-hook #'editorconfig-mode-apply))
 
 (defun my/c-ts-dedent ()
