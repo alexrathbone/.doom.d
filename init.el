@@ -23,7 +23,7 @@
        doom
        dashboard
        hl-todo
-       ;; indent-guides
+       indent-guides
        modeline
        ophints
        (popup +defaults)
