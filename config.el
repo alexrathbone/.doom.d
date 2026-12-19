@@ -19,6 +19,11 @@
       doom-font (font-spec :family "JetBrains Mono" :size 13)
       doom-variable-pitch-font (font-spec :family "DejaVu sans" :size 13))
 
+;; Japanese font fallback
+(let ((jp-font (font-spec :family "Noto Sans CJK JP")))
+        (set-fontset-font t 'han jp-font nil 'prepend)
+        (set-fontset-font t 'kana jp-font nil 'prepend))
+
 ;; Hide line numbers
 (setq display-line-numbers-type nil)
 
